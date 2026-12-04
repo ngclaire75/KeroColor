@@ -1,4 +1,4 @@
-/* Sections below the Explore page's card grid. Same cream canvas, Inter,
+/* Sections below the Explore page's card grid. Same white canvas, Inter,
    thin dark card borders, and pill-shaped labels as the gallery and card
    grid above; --xm-accent is the active color family's own hero color
    (set inline by ExploreMore.jsx), so these sections re-theme along with
@@ -7,7 +7,7 @@
   --xm-ink: #2a1a1e;
   --xm-muted: rgba(42, 26, 30, 0.6);
   --xm-line: rgba(42, 26, 30, 0.18);
-  background: #f8f2ea;
+  background: #fff;
   color: var(--xm-ink);
   font-family: 'Inter', sans-serif;
 }

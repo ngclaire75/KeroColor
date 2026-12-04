@@ -8,7 +8,7 @@ import './PageLoader.css'
 // and page switches everywhere else
 const MIN_DURATION = { full: 2800, fast: 450 }
 const DOT_COUNT = 24      // dots in the p5 progress indicator
-const LOADER_BG = '#3d110f' // keep in sync with .plx in PageLoader.css
+const LOADER_BG = '#000000' // keep in sync with .plx in PageLoader.css
 const DOT_PITCH = 4 / 900 // halftone grid spacing, in figure heights (see index.html)
 
 const TRAIL = 6   // smoky puffs per trail (lead puff + fading followers)

@@ -15,7 +15,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background: rgba(252, 247, 241, 0.96);
+  background: rgba(255, 255, 255, 0.96);
   border-radius: 8px;
   padding: 7px 12px 7px 9px;
   pointer-events: none;

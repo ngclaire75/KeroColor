@@ -1,22 +1,12 @@
 import { useEffect, useState, useCallback, lazy, Suspense } from 'react'
-import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
+import { Routes, Route, useLocation } from 'react-router-dom'
 import { SearchProvider } from './SearchContext'
 import { HeroVideoProvider } from './HeroVideoContext'
 import Navbar     from './components/Navbar'
-import SiteHeader from './components/SiteHeader'
-import InfoBar    from './components/InfoBar'
-import Hero       from './components/Hero'
-import Ticker     from './components/Ticker'
-import HowWeWork    from './components/HowWeWork'
-import ColorMeaning    from './components/ColorMeaning'
-import AboutUs         from './components/AboutUs'
-import ContactSection  from './components/ContactSection'
-import FaqSection      from './components/FaqSection'
-import Footer          from './components/Footer'
+import HomeMain   from './components/home/HomeMain'
+import Footer     from './components/Footer'
 import PageLoader from './components/PageLoader'
 import { PLAY_LOADER_EVENT } from './utils/pageLoader'
-import cakeImg    from '../images/model2.webp'
-import drinkImg   from '../images/model1.webp'
 import './App.css'
 
 // Lazy — each page's JS (and everything it imports) now ships in its own
@@ -49,7 +39,6 @@ function ScrollToHash() {
 const IS_RELOAD = performance.getEntriesByType?.('navigation')?.[0]?.type === 'reload'
 
 export default function App() {
-  const navigate = useNavigate()
   // Homepage intro loader — shown on the first homepage visit per page
   // load, not again when navigating back to it.
   const [homeLoaderDone, setHomeLoaderDone] = useState(false)
@@ -88,21 +77,7 @@ export default function App() {
     <div className="site">
       {!homeLoaderDone && <PageLoader fast={IS_RELOAD} onDone={handleHomeLoaderDone} />}
       <Navbar />
-      <SiteHeader />
-      <InfoBar onDateClick={() => navigate('/calendar')} />
-      <div className="mobile-strip mobile-strip--model2">
-        <img src={cakeImg} alt="Model" />
-      </div>
-      <Hero />
-      <div className="mobile-strip mobile-strip--model1">
-        <img src={drinkImg} alt="Model" />
-      </div>
-      <Ticker />
-      <HowWeWork />
-      <ColorMeaning />
-      <ContactSection />
-      <FaqSection />
-      <AboutUs />
+      <HomeMain ready={homeLoaderDone && !showPageLoader} />
       <Footer />
     </div>
   )

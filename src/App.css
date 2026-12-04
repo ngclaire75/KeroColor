@@ -3,27 +3,3 @@
   display: flex;
   flex-direction: column;
 }
-
-.mobile-strip {
-  display: none;
-}
-
-@media (max-width: 640px) {
-  .mobile-strip {
-    display: block;
-    width: 100%;
-    height: 46.5vw;
-    overflow: hidden;
-  }
-
-  .mobile-strip img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-    display: block;
-  }
-
-  .mobile-strip--model2 img { object-position: center 28%; }
-  .mobile-strip--model1 img { object-position: center 40%; }
-}

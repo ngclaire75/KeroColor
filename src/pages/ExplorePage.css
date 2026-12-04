@@ -1,6 +1,6 @@
 .explore-page {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  background: #f8f2ea;
+  background: #fff;
 }
 
 /* Legal footer top gap — matches the gap above the 9-grid section */
@@ -19,7 +19,7 @@
 
 /* explore-page custom nav */
 .explore-nav {
-  background: #f8f2ea;
+  background: #fff;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;

@@ -2,7 +2,7 @@
   position: relative;
   z-index: 3;
   width: 100%;
-  background: #f8f2ea;
+  background: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -109,7 +109,7 @@
 }
 
 .gallery-page-btn {
-  background: #f8f2ea;
+  background: #fff;
   border: 1px solid #111;
   border-radius: 999px;
   padding: 0.35rem 1.1rem;
@@ -189,7 +189,7 @@
   left: 50%;
   transform: translateX(-50%) translateY(-4px);
   white-space: nowrap;
-  background: #f8f2ea;
+  background: #fff;
   border: 1px solid #111;
   border-radius: 999px;
   padding: 0.3rem 0.75rem;

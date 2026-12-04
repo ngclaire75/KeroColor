@@ -1,5 +1,5 @@
 .navbar {
-  background: #4d0c12;
+  background: #fff;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -9,7 +9,7 @@
 }
 
 .nav-link {
-  color: #fff;
+  color: #000;
   text-decoration: none;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 0.82rem;
@@ -21,12 +21,9 @@
 }
 
 .nav-link:hover {
-  color: rgba(255, 255, 255, 0.65);
+  color: rgba(0, 0, 0, 0.5);
 }
 
-.nav-break {
-  display: none;
-}
 
 @media (max-width: 640px) {
   .navbar {
@@ -38,9 +35,5 @@
 
   .nav-link {
     font-size: clamp(0.68rem, 2.2vw, 0.84rem);
-  }
-
-  .nav-break {
-    display: none;
   }
 }
