@@ -131,6 +131,8 @@
   grid-row: 1 / 4;
 }
 
+.cv-fig img { filter: saturate(0.75) contrast(1.1); }
+
 .cv-title {
   grid-column: 5 / 13;
   grid-row: 1;
@@ -221,7 +223,7 @@
   object-position: 50% 85%;
   display: block;
   border-radius: var(--r);
-  filter: saturate(0.92) contrast(1.18);
+  filter: saturate(0.7) contrast(1.18);
 }
 
 /* ── Ribbon (straight marquee) ───────────────────────────────────────── */
